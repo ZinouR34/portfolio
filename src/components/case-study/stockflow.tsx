@@ -153,6 +153,7 @@ function ScreenRow({ screen, index }: { screen: Screen; index: number }) {
             src={screen.src}
             alt={screen.title}
             fill
+            unoptimized
             sizes="(max-width: 1024px) 92vw, 660px"
             className="object-cover object-top"
           />
