@@ -1,6 +1,7 @@
 import {
   Atom,
   Award,
+  Boxes,
   Braces,
   Cloud,
   Code2,
@@ -245,6 +246,10 @@ export type Project = {
   featured?: boolean;
   /** Public live demo URL, if deployed. */
   demoUrl?: string;
+  /** Internal case-study page, if the project has a full presentation. */
+  caseUrl?: string;
+  /** Which animated hero mock to render on the featured card. */
+  visual?: "coffee" | "stockflow";
 };
 
 export const projects: Project[] = [
@@ -264,7 +269,28 @@ export const projects: Project[] = [
     stack: ["Next.js", "React", "Supabase", "PostgreSQL", "TailwindCSS", "Vercel"],
     icon: QrCode,
     featured: true,
+    visual: "coffee",
+    caseUrl: "/projects/coffee-shop",
     demoUrl: "https://coffee-flow-zineddine.vercel.app/shop/anis/table/1/menu",
+  },
+  {
+    title: "StockFlow — Inventory & Delivery ERP",
+    description:
+      "An internal ERP for a B2B wholesale and cash-on-delivery business: products, stock movements, orders, clients, employees, carrier deliveries and PDF/Excel reports — with admin and employee roles.",
+    features: [
+      "Role-Based Access",
+      "Stock Management",
+      "Order Workflow",
+      "DHD Deliveries",
+      "Barcodes",
+      "PDF & Excel Reports",
+      "Dark Mode",
+    ],
+    stack: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "TailwindCSS"],
+    icon: Boxes,
+    featured: true,
+    visual: "stockflow",
+    caseUrl: "/projects/stockflow",
   },
   {
     title: "Mobile Network Simulator",
