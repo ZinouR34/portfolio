@@ -9,6 +9,14 @@ export const metadata: Metadata = {
     title: "StockFlow — Inventory & Delivery ERP — Case Study",
     description:
       "Role-based ERP for stock, orders and deliveries — built with Next.js, TypeScript, Supabase and PostgreSQL.",
+    url: "/projects/stockflow",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "StockFlow — Inventory & Delivery ERP — Case Study",
+    description:
+      "Role-based ERP for stock, orders and deliveries — built with Next.js, TypeScript, Supabase and PostgreSQL.",
   },
 };
 
