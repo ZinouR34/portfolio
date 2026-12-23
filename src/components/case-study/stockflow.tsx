@@ -47,19 +47,19 @@ const adminScreens: Screen[] = [
     title: "Products",
     caption:
       "The full catalog with SKU, category, average cost, sale price, live stock and status — plus quick actions to add stock or create a product.",
-    src: "/projects/stockflow/products.png",
+    src: "/projects/stockflow/products-list.png",
   },
   {
     title: "Categories",
     caption:
       "Group products into categories with descriptions and a live product count on each one.",
-    src: "/projects/stockflow/categories.png",
+    src: "/projects/stockflow/categories-list.png",
   },
   {
     title: "Stock movements",
     caption:
       "An audit register of every entry, exit and adjustment — with quantity delta, reason and timestamp. Order shipments write their own stock-out lines automatically.",
-    src: "/projects/stockflow/stock.png",
+    src: "/projects/stockflow/stock-list.png",
   },
   {
     title: "Deliveries (DHD)",
