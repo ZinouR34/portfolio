@@ -271,7 +271,7 @@ export const projects: Project[] = [
     featured: true,
     visual: "coffee",
     caseUrl: "/projects/coffee-shop",
-    demoUrl: "https://coffee-flow-zineddine.vercel.app/shop/anis/table/1/menu",
+    demoUrl: "/demo/cafe.html",
   },
   {
     title: "StockFlow — Inventory & Delivery ERP",

@@ -28,7 +28,7 @@ const stack = ["Next.js", "React", "Supabase", "PostgreSQL", "TailwindCSS", "Ver
 
 const demoUrl =
   projects.find((p) => p.featured)?.demoUrl ??
-  "https://coffee-flow-zineddine.vercel.app/shop/anis/table/1/menu";
+  "/demo/cafe.html";
 
 const journey = [
   {
