@@ -58,7 +58,7 @@ export function About() {
                     <p className="text-xs font-semibold uppercase tracking-wider text-secondary-foreground/60 dark:text-muted-foreground">
                       {fact.label}
                     </p>
-                    <p className="font-semibold">{fact.value}</p>
+                    <p className="font-semibold [overflow-wrap:anywhere]">{fact.value}</p>
                   </div>
                 </li>
               ))}
