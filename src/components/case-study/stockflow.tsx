@@ -230,8 +230,14 @@ export function StockFlowCaseStudy() {
             <motion.div
               {...fadeUp}
               transition={{ ...fadeUp.transition, delay: 0.32 }}
-              className="mt-8"
+              className="mt-8 flex flex-wrap justify-center gap-3"
             >
+              <Button asChild size="lg">
+                <a href="/demo/stock.html" target="_blank" rel="noopener noreferrer">
+                  <Boxes className="size-4" />
+                  Try the stock demo
+                </a>
+              </Button>
               <Button asChild size="lg" variant="outline">
                 <a href={site.socials.github} target="_blank" rel="noopener noreferrer">
                   <GithubIcon className="size-4" />

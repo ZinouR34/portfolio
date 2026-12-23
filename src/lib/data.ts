@@ -291,6 +291,7 @@ export const projects: Project[] = [
     featured: true,
     visual: "stockflow",
     caseUrl: "/projects/stockflow",
+    demoUrl: "/demo/stock.html",
   },
   {
     title: "Mobile Network Simulator",

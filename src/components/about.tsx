@@ -14,7 +14,7 @@ export function About() {
       title="Who is Zineddine?"
       description="A software engineer in the making, equally at home in application code and network diagrams."
     >
-      <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.15fr_0.85fr]">
         <Card className="h-full">
           <CardContent className="flex h-full flex-col gap-5 p-7 sm:p-9">
             {aboutParagraphs.map((paragraph) => (
@@ -58,7 +58,7 @@ export function About() {
                     <p className="text-xs font-semibold uppercase tracking-wider text-secondary-foreground/60 dark:text-muted-foreground">
                       {fact.label}
                     </p>
-                    <p className="truncate font-semibold">{fact.value}</p>
+                    <p className="font-semibold">{fact.value}</p>
                   </div>
                 </li>
               ))}
