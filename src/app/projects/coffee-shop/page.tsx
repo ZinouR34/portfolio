@@ -9,6 +9,14 @@ export const metadata: Metadata = {
     title: "Coffee and Fast Food Shop Ordering System — Case Study",
     description:
       "QR ordering, realtime kitchen stations, POS and admin dashboard — a full-stack platform built with Next.js and Supabase.",
+    url: "/projects/coffee-shop",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Coffee and Fast Food Shop Ordering System — Case Study",
+    description:
+      "QR ordering, realtime kitchen stations, POS and admin dashboard — a full-stack platform built with Next.js and Supabase.",
   },
 };
 

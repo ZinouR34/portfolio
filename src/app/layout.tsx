@@ -49,7 +49,8 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "/",
+    // Relative to the current page, so each page points to itself.
+    canonical: "./",
   },
 };
 

@@ -6,8 +6,7 @@ export const site = {
   name: "Zaaboub Zineddine Yanis",
   shortName: "Zineddine",
   initials: "ZY",
-  // TODO: replace with your real domain once deployed.
-  url: "https://zineddine-yanis.vercel.app",
+  url: "https://portfolio-red-ten-99.vercel.app",
   title: "Zaaboub Zineddine Yanis — Software Engineer & Network Specialist",
   description:
     "Portfolio of Zaaboub Zineddine Yanis, Master's student in Computer Science (Networks & Distributed Systems) at Ferhat Abbas University Sétif 1. I build scalable web applications, distributed systems, networking solutions and AI-powered software.",
